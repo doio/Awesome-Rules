@@ -9,6 +9,14 @@
 # IP-CIDR: 10
 # USER-AGENT: 7
 # TOTAL: 1802
+
+# Apple Intelligence
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+
 DOMAIN,apps.apple.com
 DOMAIN,itunes.apple.com
 //DOMAIN,a1.mzstatic.com
