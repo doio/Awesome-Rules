@@ -6,9 +6,6 @@ USER-AGENT,Instagram*
 USER-AGENT,Resilio Sync*
 USER-AGENT,WhatsApp*
 
-# > Google Voice
-DOMAIN,voice.telephony.goog
-
 # > Line
 DOMAIN-SUFFIX,lin.ee
 DOMAIN-SUFFIX,line.me
@@ -17,13 +14,6 @@ DOMAIN-SUFFIX,line-apps.com
 DOMAIN-SUFFIX,line-cdn.net
 DOMAIN-SUFFIX,line-scdn.net
 DOMAIN-SUFFIX,nhncorp.jp
-
-# > Microsoft Proxy
-USER-AGENT,OneDrive*
-DOMAIN-KEYWORD,onedrive
-DOMAIN-SUFFIX,onedrive.com
-DOMAIN-SUFFIX,skype.com
-DOMAIN-SUFFIX,storage.live.com
 
 # > Pornhub
 DOMAIN-SUFFIX,phncdn.com
@@ -246,15 +236,10 @@ DOMAIN-SUFFIX,go.jp
 DOMAIN-SUFFIX,godaddy.com
 DOMAIN-SUFFIX,golang.org
 DOMAIN-SUFFIX,gongm.in
-DOMAIN-SUFFIX,goo.gl
 DOMAIN-SUFFIX,goodreaders.com
 DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,gravatar.com
-DOMAIN-SUFFIX,gstatic.cn
-DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,gunsamerica.com
-DOMAIN-SUFFIX,gvt0.com
-DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,helpshift.com
 DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,hockeyapp.net
@@ -648,7 +633,6 @@ DOMAIN-KEYWORD,github
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,twitter
 DOMAIN-KEYWORD,whatsapp
-DOMAIN-KEYWORD,google
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,2mdn.net
 DOMAIN-SUFFIX,abc.xyz
@@ -667,9 +651,7 @@ DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,gcr.io
-DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,gosetsuden.jp
-DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gwtproject.org
 DOMAIN-SUFFIX,heroku.com
 DOMAIN-SUFFIX,html5rocks.com
